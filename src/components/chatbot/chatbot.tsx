@@ -218,9 +218,13 @@ const ChatWidget = () => {
   const [isCoding, setIsCoding] = useState(false);
   const { contextMessage } = useContext(ChatContext);
 
+  const screenWidth = typeof window !== "undefined" ? window.innerWidth : 1024;
+
   useEffect(() => {
-    setOpen(true);
-    setUserMessage(contextMessage);
+    if (screenWidth > 640) {
+      setOpen(true);
+      setUserMessage(contextMessage);
+    }
   }, [contextMessage]);
 
   const SUGGESTED_MESSAGE = "I need help";

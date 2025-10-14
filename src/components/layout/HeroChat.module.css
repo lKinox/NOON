@@ -57,6 +57,18 @@
   }
 }
 
+@media screen and (max-width: 769px) {
+  .prompts {
+    & button {
+      font-size: 12px;
+    }
+  }
+  
+  .textarea {
+    font-size: 14px;
+  }
+}
+
 .send {
   width: 36px;
   height: 36px;

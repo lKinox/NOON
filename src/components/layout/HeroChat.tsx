@@ -35,7 +35,7 @@ export default function HeroChat() {
 
       <div className={styles.buttons}>
         <div className={styles.prompts}>
-          <button onClick={() => handleBtnPrompt(promptMsgNoon)}>
+          <button onClick={() => handleBtnPrompt(promptMsgNoon)} className="">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="16"
